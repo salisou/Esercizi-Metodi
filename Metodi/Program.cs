@@ -1,6 +1,6 @@
-﻿namespace Esercizi_Metodi
+﻿namespace Metodi
 {
-    internal class Program
+    internal static class Program
     {
         static void Main(string[] args)
         {
@@ -28,6 +28,10 @@
             // Stampa Saluta 
             Saluta("Moussa");
             StampaInfo("Giorgio", 35);
+
+            string msg = "ciao dev di talentForm!";
+            StampaInMaiuscolo(msg);
+
         }
 
         // Metedo che restituisce la somma di due numeri
@@ -68,6 +72,11 @@
         static void StampaInfo(string nome, int età)
         {
             Console.WriteLine("Nome: " + nome + ", Età: " + età);
+        }
+
+        public static void StampaInMaiuscolo(this string str)
+        {
+            Console.WriteLine(str.ToUpper());
         }
     }
 }
